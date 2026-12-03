@@ -58,26 +58,7 @@
 
 ## Featured Systems & Projects
 
-### 01. HEATtoLOAD — India Peak Electricity Demand & Thermal Sensitivity
-`Empirical Econometrics · Climate Risk · Energy Telemetry · Production Glassmorphism`
-
-An end-to-end, reproducible empirical investigation quantifying the non-linear relationship between ambient temperature, humidity, and daily peak electricity demand across 16 major Indian states (>85% of national consumption).
-
-- **Grid-India & ERA5 Telemetry:** Pairs 735 consecutive days of official SCADA telemetry with ECMWF ERA5 reanalysis to isolate weather-driven cooling demand.
-- **Thermal Sensitivity Modeling:** Discovers a national marginal sensitivity of +2,761.9 MW/°C (+1.62%/°C) with state-level cooling inflection thresholds between 22°C and 27°C.
-- **Glassmorphic Cockpit:** Interactive analytics cockpit with real-time scenario simulation, 10/10 verified test suite, and cryptographically hashed claims.
-
-**Tech Stack:** `Python` `DuckDB` `Polars` `ECMWF ERA5` `Grid-India SCADA` `LightGBM` `JavaScript` `CSS Glassmorphism` `Pytest`
-
-<p align="right">
-  <a href="https://github.com/Parv-spamz/HeatToLoad">
-    <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
-  </a>
-</p>
-
----
-
-### 02. CRoyaleAI — AI That Plays Clash Royale
+### 01. CRoyaleAI — AI That Plays Clash Royale
 `Game AI · Machine Learning · Reinforcement Learning`
 
 An AI agent that learns to play Clash Royale using match replays and simulated games. It chooses which card to play and where to place it without accessing information hidden from the player.
@@ -88,6 +69,7 @@ An AI agent that learns to play Clash Royale using match replays and simulated g
 
 **Tech Stack:** `Python` `C++` `Spatial Transformer Model` `PPO Reinforcement Learning` `Android Engine Tools`
 
+[View Source](https://github.com/Parv-spamz/CRoyaleAI)
 <p align="right">
   <a href="https://github.com/Parv-spamz/CRoyaleAI">
     <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
@@ -96,29 +78,27 @@ An AI agent that learns to play Clash Royale using match replays and simulated g
 
 ---
 
-### 03. CPU Scheduling Visualiser — Interactive 3D OS Scheduler
-`Operating Systems · 3D WebGL · Interactive Simulation`
+### 02. HEATtoLOAD — India Peak Electricity Demand & Thermal Sensitivity
+`Empirical Econometrics · Climate Risk · Energy Telemetry · Production Glassmorphism`
 
-An interactive 3D ATX motherboard simulation that visualizes how CPU scheduling algorithms—FCFS, SJF, Priority, and Round Robin—dispatch processes from storage to RAM and onto the CPU core, one event at a time.
+An end-to-end, reproducible empirical investigation quantifying the non-linear relationship between ambient temperature, humidity, and daily peak electricity demand across 16 major Indian states (>85% of national consumption).
 
-- **Real-Time 3D Hardware Pipeline:** Procedurally built with React Three Fiber and Three.js; processes travel from the SSD across the board, queue in DDR5 ready-queue slots, and execute on the CPU socket with a live time-slice ring.
-- **Pure TypeScript Scheduling Engine:** Simulates preemptive and non-preemptive FCFS, SJF, Priority, and Round Robin algorithms, backed by 104 Vitest unit tests, a synchronized Gantt chart scrubber, and shareable URL state.
-- **Algorithm Comparison & Metrics:** Benchmarks all four algorithms side-by-side on the same workload—reporting waiting, turnaround, and response times, CPU utilization, context switches, and CSV export.
+- **Grid-India & ERA5 Telemetry:** Pairs 735 consecutive days of official SCADA telemetry with ECMWF ERA5 reanalysis to isolate weather-driven cooling demand.
+- **Thermal Sensitivity Modeling:** Discovers a national marginal sensitivity of +2,761.9 MW/°C (+1.62%/°C) with state-level cooling inflection thresholds between 22°C and 27°C.
+- **Glassmorphic Cockpit:** Interactive analytics cockpit with real-time scenario simulation, 10/10 verified test suite, and cryptographically hashed claims.
 
-**Tech Stack:** `TypeScript` `React 19` `Three.js` `React Three Fiber` `Zustand` `Vite` `Vitest`
+**Tech Stack:** `Python` `DuckDB` `Polars` `ECMWF ERA5` `Grid-India SCADA` `LightGBM` `JavaScript` `CSS Glassmorphism` `Pytest`
 
+[View Source](https://github.com/Parv-spamz/HeatToLoad)
 <p align="right">
-  <a href="https://cpu-scheduling-visualiser.netlify.app/#w=0.6.2,0.2.1,0.4.3&a=fcfs&q=2&p=0&h=1">
-    <img align="left" src="https://img.shields.io/badge/Live%20Demo-Launch%203D%20App%20%E2%86%97-0284c7?style=for-the-badge&logo=netlify&logoColor=38bdf8&labelColor=0d1117" height="30" alt="Live Demo" />
-  </a>
-  <a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser">
+  <a href="https://github.com/Parv-spamz/HeatToLoad">
     <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
   </a>
 </p>
 
 ---
 
-### 04. GradeNest — Multi-School Academic Records & Credential Platform
+### 03. GradeNest — Multi-School Academic Records & Credential Platform
 `[Private Project]` • `Full-Stack Development · Multi-Tenant SaaS · Cryptographic Verification`
 
 A multi-tenant school management platform that brings marks entry, maker-checker review, report card generation, certificates, exams, timetables, and fee ledgers into one database-isolated system.
@@ -131,7 +111,50 @@ A multi-tenant school management platform that brings marks entry, maker-checker
 
 ---
 
-### 05. Doctor Appointment Scheduling System
+### 04. CPU Scheduling Visualiser — Interactive 3D OS Scheduler
+`Operating Systems · 3D WebGL · Interactive Simulation`
+
+An interactive 3D ATX motherboard simulation that visualizes how CPU scheduling algorithms—FCFS, SJF, Priority, and Round Robin—dispatch processes from storage to RAM and onto the CPU core, one event at a time.
+
+- **Real-Time 3D Hardware Pipeline:** Procedurally built with React Three Fiber and Three.js; processes travel from the SSD across the board, queue in DDR5 ready-queue slots, and execute on the CPU socket with a live time-slice ring.
+- **Pure TypeScript Scheduling Engine:** Simulates preemptive and non-preemptive FCFS, SJF, Priority, and Round Robin algorithms, backed by 104 Vitest unit tests, a synchronized Gantt chart scrubber, and shareable URL state.
+- **Algorithm Comparison & Metrics:** Benchmarks all four algorithms side-by-side on the same workload—reporting waiting, turnaround, and response times, CPU utilization, context switches, and CSV export.
+
+**Tech Stack:** `TypeScript` `React 19` `Three.js` `React Three Fiber` `Zustand` `Vite` `Vitest`
+
+[Live Demo](https://cpu-scheduling-visualiser.netlify.app/#w=0.6.2,0.2.1,0.4.3&a=fcfs&q=2&p=0&h=1) · [View Source](https://github.com/Parv-spamz/CPU-scheduling-visualiser)
+<p align="right">
+  <a href="https://cpu-scheduling-visualiser.netlify.app/#w=0.6.2,0.2.1,0.4.3&a=fcfs&q=2&p=0&h=1">
+    <img align="left" src="https://img.shields.io/badge/Live%20Demo-Launch%203D%20App%20%E2%86%97-0284c7?style=for-the-badge&logo=netlify&logoColor=38bdf8&labelColor=0d1117" height="30" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser">
+    <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
+  </a>
+</p>
+
+---
+
+### 05. Canteen Sales Regression — Demand Forecasting & Kitchen Analytics
+`Machine Learning · Demand Forecasting · Retail Analytics`
+
+An end-to-end sales analytics and Random Forest demand forecasting system that turns 5,970 canteen orders across 180 days into a 7-day kitchen preparation schedule.
+
+- **Zero-Filled Demand Modeling:** Aggregates order logs into a 1,260-row daily demand table and trains a scikit-learn Random Forest pipeline on a strict chronological split (Test R² = 0.716, MAE = 1.53 portions).
+- **Actionable Kitchen Forecasting:** Generates per-item 7-day preparation plans with projected units, expected revenue, and peak demand days to reduce food waste and stockouts.
+- **Interactive Analytics Dashboard:** Multi-tab Streamlit and Plotly interface tracking KPIs, 7-day moving revenue trends, hourly rush windows, product shares, and feature importances.
+
+**Tech Stack:** `Python` `scikit-learn` `Pandas` `NumPy` `Streamlit` `Plotly` `Pytest`
+
+[View Source](https://github.com/Parv-spamz/canteen-sales-regression)
+<p align="right">
+  <a href="https://github.com/Parv-spamz/canteen-sales-regression">
+    <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
+  </a>
+</p>
+
+---
+
+### 06. Doctor Appointment Scheduling System
 `Healthcare · Web Development · Automation`
 
 A doctor appointment system that adjusts the schedule when a procedure runs late and helps patients avoid unnecessary waiting.
@@ -142,6 +165,7 @@ A doctor appointment system that adjusts the schedule when a procedure runs late
 
 **Tech Stack:** `Python` `Flask` `HTML` `JavaScript` `SQLite` `Twilio SMS`
 
+[View Source](https://github.com/Parv-spamz/Parv_Arora_Anshika_Trikha_Doctor_Appointment_Scheduling_System)
 <p align="right">
   <a href="https://github.com/Parv-spamz/Parv_Arora_Anshika_Trikha_Doctor_Appointment_Scheduling_System">
     <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
