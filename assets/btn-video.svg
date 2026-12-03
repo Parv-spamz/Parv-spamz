@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="30" viewBox="0 0 122 30" role="img" aria-label="Watch Demo Video">
+  <rect x="0.75" y="0.75" width="120.5" height="28.5" rx="7" fill="#0d1117" stroke="#1e3a5f" stroke-width="1"/>
+  <polygon points="14,10 14,20 23,15" fill="#38bdf8"/>
+  <text x="31" y="19.5" fill="#7dd3fc" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Demo Video</text>
+</svg>
