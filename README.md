@@ -98,20 +98,7 @@ An end-to-end, reproducible empirical investigation quantifying the non-linear r
 
 ---
 
-### 03. GradeNest — Multi-School Academic Records & Credential Platform
-`[Private Project]` • `Full-Stack Development · Multi-Tenant SaaS · Cryptographic Verification`
-
-A multi-tenant school management platform that brings marks entry, maker-checker review, report card generation, certificates, exams, timetables, and fee ledgers into one database-isolated system.
-
-- **Maker-Checker Marks Workflow:** Subject teachers enter marks, class teachers verify or return lists and submit merged class spreadsheets, and administrators generate and release whole-class report card batches.
-- **Database-Level Tenant Isolation:** Enforces PostgreSQL Row-Level Security (RLS) on every tenant table, dynamic assignment-based permissions, `httpOnly` cookie sessions with CSRF protection, Keycloak OIDC, and an append-only audit log.
-- **Tamper-Evident PDFs & AI Insights:** Renders sealed report cards and certificates via Gotenberg with SHA-256 hashes, QR verification endpoints, versioned corrections, and Gemini-powered teacher remark suggestions across 40+ pages.
-
-**Tech Stack:** `Next.js 16` `React 19` `FastAPI` `Python` `PostgreSQL 16 (RLS)` `Celery` `Redis` `Gotenberg` `Keycloak` `Tailwind CSS` `Gemini` `SHA-256 QR`
-
----
-
-### 04. CPU Scheduling Visualiser — Interactive 3D OS Scheduler
+### 03. CPU Scheduling Visualiser — Interactive 3D OS Scheduler
 `Operating Systems · 3D WebGL · Interactive Simulation`
 
 An interactive 3D ATX motherboard simulation that visualizes how CPU scheduling algorithms—FCFS, SJF, Priority, and Round Robin—dispatch processes from storage to RAM and onto the CPU core, one event at a time.
@@ -134,7 +121,7 @@ An interactive 3D ATX motherboard simulation that visualizes how CPU scheduling 
 
 ---
 
-### 05. Canteen Sales Regression — Demand Forecasting & Kitchen Analytics
+### 04. Canteen Sales Regression — Demand Forecasting & Kitchen Analytics
 `Machine Learning · Demand Forecasting · Retail Analytics`
 
 An end-to-end sales analytics and Random Forest demand forecasting system that turns 5,970 canteen orders across 180 days into a 7-day kitchen preparation schedule.
@@ -151,6 +138,19 @@ An end-to-end sales analytics and Random Forest demand forecasting system that t
     <img src="https://img.shields.io/badge/View%20Source-GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8&labelColor=161b22" height="30" alt="View Source" />
   </a>
 </p>
+
+---
+
+### 05. GradeNest — Multi-School Academic Records & Credential Platform
+`[Private Project]` • `Full-Stack Development · Multi-Tenant SaaS · Cryptographic Verification`
+
+A multi-tenant school management platform that brings marks entry, maker-checker review, report card generation, certificates, exams, timetables, and fee ledgers into one database-isolated system.
+
+- **Maker-Checker Marks Workflow:** Subject teachers enter marks, class teachers verify or return lists and submit merged class spreadsheets, and administrators generate and release whole-class report card batches.
+- **Database-Level Tenant Isolation:** Enforces PostgreSQL Row-Level Security (RLS) on every tenant table, dynamic assignment-based permissions, `httpOnly` cookie sessions with CSRF protection, Keycloak OIDC, and an append-only audit log.
+- **Tamper-Evident PDFs & AI Insights:** Renders sealed report cards and certificates via Gotenberg with SHA-256 hashes, QR verification endpoints, versioned corrections, and Gemini-powered teacher remark suggestions across 40+ pages.
+
+**Tech Stack:** `Next.js 16` `React 19` `FastAPI` `Python` `PostgreSQL 16 (RLS)` `Celery` `Redis` `Gotenberg` `Keycloak` `Tailwind CSS` `Gemini` `SHA-256 QR`
 
 ---
 
