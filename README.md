@@ -115,7 +115,7 @@
 <table align="center" width="860">
   <tr>
     <td width="420" valign="middle">
-      <a href="https://cpu-scheduling-visualiser.netlify.app/#w=0.6.2,0.2.1,0.4.3&a=fcfs&q=2&p=0&h=1"><img src="https://raw.githubusercontent.com/Parv-spamz/CPU-scheduling-visualiser/main/assets/board.png" width="400" alt="CPU Scheduling Visualiser 3D ATX Motherboard" /></a>
+      <a href="https://cpu-scheduling-visualiser.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/CPU-scheduling-visualiser/main/assets/board.png" width="400" alt="CPU Scheduling Visualiser 3D ATX Motherboard" /></a>
     </td>
     <td width="440" valign="middle">
       <sub><b>03 · OPERATING SYSTEMS &amp; 3D WEBGL</b></sub>
@@ -124,7 +124,7 @@
       <p><b>4</b> schedulers &nbsp;·&nbsp; <b>104</b> Vitest tests &nbsp;·&nbsp; <b>Live 3D</b> app</p>
       <p><sub>TypeScript · React 19 · Three.js · Vitest</sub></p>
       <p>
-        <a href="https://cpu-scheduling-visualiser.netlify.app/#w=0.6.2,0.2.1,0.4.3&a=fcfs&q=2&p=0&h=1"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-live-demo.svg" height="30" alt="Launch CPU Scheduling Visualiser Live Demo" /></a>
+        <a href="https://cpu-scheduling-visualiser.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-live-demo.svg" height="30" alt="Launch CPU Scheduling Visualiser Live Demo" /></a>
         &nbsp;
         <a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="30" alt="View CPU Scheduling Visualiser Source on GitHub" /></a>
       </p>
