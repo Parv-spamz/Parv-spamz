@@ -61,37 +61,10 @@
 <table align="center" width="860">
   <tr>
     <td width="420" valign="middle">
-      <a href="https://github.com/Parv-spamz/CRoyaleAI"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/croyaleai-preview.svg" width="400" alt="CRoyaleAI Spatial Transformer and PPO Arena Simulation" /></a>
-    </td>
-    <td width="440" valign="middle">
-      <sub><b>01 · GAME AI &amp; REINFORCEMENT LEARNING</b></sub>
-      <h3><a href="https://github.com/Parv-spamz/CRoyaleAI">CRoyaleAI</a></h3>
-      <p>Autonomous Clash Royale agent trained with PPO and Spatial Transformers in a C++ simulator using only player-visible state.</p>
-      <p><b>14,818</b> pro matches &nbsp;·&nbsp; <b>3.5M+</b> records &nbsp;·&nbsp; <b>C++</b> sim</p>
-      <p><sub>Python · C++ · Spatial Transformer · PPO RL</sub></p>
-      <p>
-        <a href="https://github.com/Parv-spamz/CRoyaleAI"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="30" alt="View CRoyaleAI Source on GitHub" /></a>
-      </p>
-      <details>
-        <summary><sub><b>Architecture &amp; Details</b></sub></summary>
-        <ul>
-          <li><b>Learns from Real Matches:</b> Uses 14,818 match replays and over 3.5 million training records.</li>
-          <li><b>Zero-Privilege Decisions:</b> Chooses which card to play, when to act, and where to place troops without hidden state.</li>
-          <li><b>C++ Game Simulator:</b> Evaluates strategies and predicts troop and projectile movement to compensate for input delays.</li>
-          <li><b>Full Stack:</b> <code>Python</code> <code>C++</code> <code>Spatial Transformer Model</code> <code>PPO Reinforcement Learning</code> <code>Android Engine Tools</code></li>
-        </ul>
-      </details>
-    </td>
-  </tr>
-</table>
-
-<table align="center" width="860">
-  <tr>
-    <td width="420" valign="middle">
       <a href="https://heattoload.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/HeatToLoad/master/reports/figures/fig3_heatwave_2024_holdout_tracking.png" width="400" alt="HEATtoLOAD May-June 2024 Heatwave Demand Tracking Plot" /></a>
     </td>
     <td width="440" valign="middle">
-      <sub><b>02 · EMPIRICAL ECONOMETRICS &amp; CLIMATE RISK</b></sub>
+      <sub><b>01 · EMPIRICAL ECONOMETRICS &amp; CLIMATE RISK</b></sub>
       <h3><a href="https://github.com/Parv-spamz/HeatToLoad">HEATtoLOAD</a></h3>
       <p>Reproducible econometric study and interactive glassmorphic cockpit quantifying weather-driven peak electricity demand across 16 Indian states (&gt;85% of national load).</p>
       <p><b>+2,761.9 MW/°C</b> sensitivity &nbsp;·&nbsp; <b>3.46%</b> MAPE &nbsp;·&nbsp; <b>10/10</b> tests</p>
@@ -118,7 +91,7 @@
       <a href="https://cpu-scheduling-visualiser.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/CPU-scheduling-visualiser/main/assets/board.png" width="400" alt="CPU Scheduling Visualiser 3D ATX Motherboard" /></a>
     </td>
     <td width="440" valign="middle">
-      <sub><b>03 · OPERATING SYSTEMS &amp; 3D WEBGL</b></sub>
+      <sub><b>02 · OPERATING SYSTEMS &amp; 3D WEBGL</b></sub>
       <h3><a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser">CPU Scheduling Visualiser</a></h3>
       <p>Interactive 3D ATX motherboard simulation visualizing FCFS, SJF, Priority, and Round Robin scheduling from SSD to RAM to CPU.</p>
       <p><b>4</b> schedulers &nbsp;·&nbsp; <b>104</b> Vitest tests &nbsp;·&nbsp; <b>Live 3D</b> app</p>
@@ -144,15 +117,17 @@
 <table align="center" width="860">
   <tr>
     <td width="420" valign="middle">
-      <a href="https://github.com/Parv-spamz/canteen-sales-regression"><img src="https://raw.githubusercontent.com/Parv-spamz/canteen-sales-regression/main/assets/overview.png" width="400" alt="Canteen Sales Regression Streamlit Analytics Dashboard" /></a>
+      <a href="https://canteen-sales-regression.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/canteen-sales-regression/main/assets/overview.png" width="400" alt="Canteen Sales Regression Streamlit Analytics Dashboard" /></a>
     </td>
     <td width="440" valign="middle">
-      <sub><b>04 · MACHINE LEARNING &amp; DEMAND FORECASTING</b></sub>
+      <sub><b>03 · MACHINE LEARNING &amp; DEMAND FORECASTING</b></sub>
       <h3><a href="https://github.com/Parv-spamz/canteen-sales-regression">Canteen Sales Regression</a></h3>
       <p>Random Forest demand forecasting pipeline and Streamlit dashboard turning 180 days of canteen orders into a 7-day kitchen prep plan.</p>
       <p><b>0.716</b> Test R² &nbsp;·&nbsp; <b>1.53</b> MAE portions &nbsp;·&nbsp; <b>5,970</b> orders</p>
       <p><sub>Python · scikit-learn · Streamlit · Plotly</sub></p>
       <p>
+        <a href="https://canteen-sales-regression.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-live-demo.svg" height="30" alt="Launch Canteen Sales Regression Live Demo" /></a>
+        &nbsp;
         <a href="https://github.com/Parv-spamz/canteen-sales-regression"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="30" alt="View Canteen Sales Regression Source on GitHub" /></a>
       </p>
       <details>
@@ -162,6 +137,33 @@
           <li><b>7-Day Kitchen Prep Schedule:</b> Forecasts per-item portions, expected revenue, and peak demand days to curb waste and stockouts.</li>
           <li><b>4-Tab Analytics Dashboard:</b> Tracks KPIs, 7-day moving revenue trends, hourly rush windows, product shares, and feature importances.</li>
           <li><b>Full Stack:</b> <code>Python</code> <code>scikit-learn</code> <code>Pandas</code> <code>NumPy</code> <code>Streamlit</code> <code>Plotly</code> <code>Pytest</code></li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
+
+<table align="center" width="860">
+  <tr>
+    <td width="420" valign="middle">
+      <a href="https://github.com/Parv-spamz/CRoyaleAI"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/croyaleai-preview.svg" width="400" alt="CRoyaleAI Spatial Transformer and PPO Arena Simulation" /></a>
+    </td>
+    <td width="440" valign="middle">
+      <sub><b>04 · GAME AI &amp; REINFORCEMENT LEARNING</b></sub>
+      <h3><a href="https://github.com/Parv-spamz/CRoyaleAI">CRoyaleAI</a></h3>
+      <p>Autonomous Clash Royale agent trained with PPO and Spatial Transformers in a C++ simulator using only player-visible state.</p>
+      <p><b>14,818</b> pro matches &nbsp;·&nbsp; <b>3.5M+</b> records &nbsp;·&nbsp; <b>C++</b> sim</p>
+      <p><sub>Python · C++ · Spatial Transformer · PPO RL</sub></p>
+      <p>
+        <a href="https://github.com/Parv-spamz/CRoyaleAI"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="30" alt="View CRoyaleAI Source on GitHub" /></a>
+      </p>
+      <details>
+        <summary><sub><b>Architecture &amp; Details</b></sub></summary>
+        <ul>
+          <li><b>Learns from Real Matches:</b> Uses 14,818 match replays and over 3.5 million training records.</li>
+          <li><b>Zero-Privilege Decisions:</b> Chooses which card to play, when to act, and where to place troops without hidden state.</li>
+          <li><b>C++ Game Simulator:</b> Evaluates strategies and predicts troop and projectile movement to compensate for input delays.</li>
+          <li><b>Full Stack:</b> <code>Python</code> <code>C++</code> <code>Spatial Transformer Model</code> <code>PPO Reinforcement Learning</code> <code>Android Engine Tools</code></li>
         </ul>
       </details>
     </td>
