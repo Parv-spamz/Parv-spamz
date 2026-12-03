@@ -88,18 +88,16 @@
 <table align="center" width="860">
   <tr>
     <td width="420" valign="middle">
-      <a href="https://github.com/Parv-spamz/HeatToLoad"><img src="https://raw.githubusercontent.com/Parv-spamz/HeatToLoad/master/reports/figures/fig3_heatwave_2024_holdout_tracking.png" width="400" alt="HEATtoLOAD May-June 2024 Heatwave Demand Tracking Plot" /></a>
+      <a href="https://heattoload.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/HeatToLoad/master/reports/figures/fig3_heatwave_2024_holdout_tracking.png" width="400" alt="HEATtoLOAD May-June 2024 Heatwave Demand Tracking Plot" /></a>
     </td>
     <td width="440" valign="middle">
       <sub><b>02 · EMPIRICAL ECONOMETRICS &amp; CLIMATE RISK</b></sub>
       <h3><a href="https://github.com/Parv-spamz/HeatToLoad">HEATtoLOAD</a></h3>
-      <p>Reproducible econometric study quantifying weather-driven peak electricity demand across 16 Indian states (&gt;85% of national load).</p>
+      <p>Reproducible econometric study and interactive glassmorphic cockpit quantifying weather-driven peak electricity demand across 16 Indian states (&gt;85% of national load).</p>
       <p><b>+2,761.9 MW/°C</b> sensitivity &nbsp;·&nbsp; <b>3.46%</b> MAPE &nbsp;·&nbsp; <b>10/10</b> tests</p>
       <p><sub>Python · DuckDB · Polars · LightGBM</sub></p>
       <p>
-        <a href="https://github.com/Parv-spamz/HeatToLoad/blob/master/demo-2%20(1)%20(1).mp4"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-video.svg" height="30" alt="Watch HEATtoLOAD Demo Video" /></a>
-        &nbsp;
-        <a href="https://github.com/Parv-spamz/HeatToLoad"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="30" alt="View HEATtoLOAD Source on GitHub" /></a>
+        <a href="https://heattoload.netlify.app/"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-live-demo.svg" height="30" alt="Launch HEATtoLOAD Live Cockpit" /></a>&nbsp;<a href="https://github.com/Parv-spamz/HeatToLoad/blob/master/demo-2%20(1)%20(1).mp4"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-video.svg" height="30" alt="Watch HEATtoLOAD Demo Video" /></a>&nbsp;<a href="https://github.com/Parv-spamz/HeatToLoad"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="30" alt="View HEATtoLOAD Source on GitHub" /></a>
       </p>
       <details>
         <summary><sub><b>Architecture &amp; Details</b></sub></summary>
