@@ -122,59 +122,53 @@
       </details>
     </td>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/gradenest-preview.svg" width="390" alt="GradeNest Multi-Tenant SaaS Architecture" />
-      <br/><sub><b>04 · PROCESS GOVERNANCE &amp; SAAS</b></sub>
-      <h3>GradeNest</h3>
-      <p>Multi-tenant school platform across <b>40+ pages</b> replacing spreadsheets with maker-checker grade review, fee ledgers, and QR report cards.</p>
-      <p><b>3-tier</b> approvals &nbsp;·&nbsp; <b>40+</b> pages &nbsp;·&nbsp; <b>SHA-256</b> PDFs</p>
+      <a href="https://github.com/Parv-spamz/Doctor_Appointment_Scheduling_System"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/scheduler-preview.svg" width="390" alt="Doctor Appointment Scheduler Preview" /></a>
+      <br/><sub><b>04 · SERVICE OPS &amp; QUEUE MANAGEMENT</b></sub>
+      <h3><a href="https://github.com/Parv-spamz/Doctor_Appointment_Scheduling_System">Doctor Appointment Scheduler</a></h3>
+      <p>Automatically shifts downstream clinic slots when procedures overrun and notifies patients via Twilio SMS to cut wait-time friction.</p>
+      <p><b>Cascade</b> rescheduling &nbsp;·&nbsp; <b>Real-time</b> SMS &nbsp;·&nbsp; <b>Dual-role</b> portal</p>
       <p>
-        <img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-private.svg" height="28" alt="Private Project" />
+        <a href="https://github.com/Parv-spamz/Doctor_Appointment_Scheduling_System/blob/main/MP2sem%20(1).mp4"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-video.svg" height="28" alt="Video" /></a>
+        &nbsp;
+        <a href="https://github.com/Parv-spamz/Doctor_Appointment_Scheduling_System"><img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/btn-source.svg" height="28" alt="Source" /></a>
       </p>
       <details>
         <summary><sub><b>Details &amp; Stack</b></sub></summary>
         <ul>
-          <li>Subject → Class Teacher → Admin workflow with Postgres 16 RLS, Keycloak OIDC, and append-only audit logs.</li>
-          <li><code>Next.js 16</code> <code>FastAPI</code> <code>PostgreSQL 16</code> <code>Celery</code> <code>Redis</code></li>
+          <li>Procedure-duration queue cascade with live doctor queue controls and automated patient updates.</li>
+          <li><code>Python</code> <code>Flask</code> <code>TypeScript</code> <code>SQLite</code> <code>Twilio SMS</code></li>
         </ul>
       </details>
     </td>
   </tr>
 </table>
 
-<details>
-  <summary><b>Additional Projects &amp; Technical Depth</b> (Doctor Scheduler · CPU Visualiser · CRoyaleAI)</summary>
-  <br/>
-  <table align="center" width="860">
-    <thead>
-      <tr>
-        <th align="left">Project</th>
-        <th align="left">Focus</th>
-        <th align="left">Highlight</th>
-        <th align="left">Links</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><b>Doctor Appointment Scheduler</b></td>
-        <td>Service Ops &amp; Queue Management</td>
-        <td>Cascading slot rescheduling + real-time Twilio SMS alerts</td>
-        <td><a href="https://github.com/Parv-spamz/Doctor_Appointment_Scheduling_System">Source</a> · <a href="https://github.com/Parv-spamz/Doctor_Appointment_Scheduling_System/blob/main/MP2sem%20(1).mp4">Video</a></td>
-      </tr>
-      <tr>
-        <td><b>CPU Scheduling Visualiser</b></td>
-        <td>3D Systems Simulation</td>
-        <td>FCFS, SJF, Priority &amp; Round Robin trade-offs · 104 Vitest tests</td>
-        <td><a href="https://cpu-scheduling-visualiser.netlify.app/">Live</a> · <a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser">Source</a></td>
-      </tr>
-      <tr>
-        <td><b>CRoyaleAI</b></td>
-        <td>RL &amp; Decision Policy</td>
-        <td>Spatial Transformer + PPO trained on 14,818 matches (3.5M+ records)</td>
-        <td><a href="https://github.com/Parv-spamz/CRoyaleAI">Source</a></td>
-      </tr>
-    </tbody>
-  </table>
-</details>
+<p><sub><b>MORE TECHNICAL WORK</b></sub></p>
+
+<table align="center" width="860">
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Focus</th>
+      <th align="left">Highlight</th>
+      <th align="left">Links</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b><a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser">CPU Scheduling Visualiser</a></b></td>
+      <td>3D Systems Simulation</td>
+      <td>FCFS, SJF, Priority &amp; Round Robin trade-offs · 104 Vitest tests</td>
+      <td><a href="https://cpu-scheduling-visualiser.netlify.app/">Live</a> · <a href="https://github.com/Parv-spamz/CPU-scheduling-visualiser">Source</a></td>
+    </tr>
+    <tr>
+      <td><b><a href="https://github.com/Parv-spamz/CRoyaleAI">CRoyaleAI</a></b></td>
+      <td>RL &amp; Decision Policy</td>
+      <td>Spatial Transformer + PPO trained on 14,818 matches (3.5M+ records)</td>
+      <td><a href="https://github.com/Parv-spamz/CRoyaleAI">Source</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
