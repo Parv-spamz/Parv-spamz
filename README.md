@@ -5,7 +5,7 @@
 ### Business Analytics · Strategy &amp; Operations · Applied Data
 
 <p>
-  Turning messy operational data into clear business decisions — backed by hands-on systems engineering and real team leadership across 1,000+ student operations, MUNs, and cloud community initiatives.
+  Turning operational data into clear business decisions — backed by applied systems engineering and team leadership across 1,000+ students, MUNs, and cloud communities.
 </p>
 
 <br/>
@@ -36,19 +36,22 @@
 <table align="center" width="860">
   <tr>
     <td width="33%" valign="top">
-      <sub><b>CAMPUS OPERATIONS &amp; LEADERSHIP</b></sub>
+      <sub><b>CAMPUS LEADERSHIP</b></sub>
       <h4>School Coordinator</h4>
-      <p>Led a tiered coordination structure — overseeing class coordinators managing <b>~1,000 students</b> across college events. Anchored the college <b>Centre of Excellence</b> launch featuring <b>Mr. Nitendra Rajput</b> (Head of AI &amp; Vice President, Mastercard).</p>
+      <p><b>~1,000 students</b> led through a tiered team of class coordinators across college events.</p>
+      <p><sub>Anchored the college Centre of Excellence launch featuring Mastercard's AI leadership.</sub></p>
     </td>
     <td width="33%" valign="top">
       <sub><b>NEGOTIATION &amp; GOVERNANCE</b></sub>
       <h4>Model United Nations</h4>
-      <p>5 MUN conferences across <b>Chair (1)</b>, <b>Best Delegate (1)</b>, <b>Delegate (2)</b>, and participant roles — building structured argumentation, stakeholder negotiation, and high-pressure room moderation.</p>
+      <p><b>Chair &amp; Best Delegate</b> across <b>5 conferences</b> — progressing from Delegate to Executive Board.</p>
+      <p><sub>High-stakes negotiation · Coalition building · Room moderation</sub></p>
     </td>
     <td width="33%" valign="top">
-      <sub><b>ECOSYSTEM &amp; COMMUNITY</b></sub>
+      <sub><b>COMMUNITY</b></sub>
       <h4>GDG Cloud New Delhi</h4>
-      <p>Active member (<b>Nov 2024 – Oct 2026</b>) engaging in workshops, webinars, hands-on Google Cloud projects, and peer knowledge-sharing sessions to bridge business needs with modern tooling.</p>
+      <p><b>2-year active member</b> (Nov 2024 – Oct 2026) in Google Cloud workshops, webinars, and hands-on projects.</p>
+      <p><sub>Peer knowledge sharing · Cloud ecosystem</sub></p>
     </td>
   </tr>
 </table>
