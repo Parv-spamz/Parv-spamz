@@ -176,29 +176,32 @@
 
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/business-leadership.svg" width="860" alt="Business and Leadership Competencies" />
+
+<br/><br/>
+
 <p align="center">
-  <sub><b>BUSINESS &amp; LEADERSHIP</b></sub><br/>
-  <code>Problem Scoping</code> <code>Demand Forecasting</code> <code>KPI &amp; Scenario Modeling</code> <code>Operations &amp; Event Execution</code> <code>Stakeholder Management</code> <code>Team Coordination</code> <code>Negotiation</code>
+  <sub><b>SUPPORTING TECHNICAL STACK</b></sub>
 </p>
 
 <p align="center">
   <sub><b>LANGUAGES</b></sub><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,cpp,ts,js,html,css&theme=dark" alt="Programming Languages" />
+    <img height="36" src="https://skillicons.dev/icons?i=python,java,cpp,ts,js,html,css&theme=dark" alt="Programming Languages" />
   </a>
 </p>
 
 <p align="center">
   <sub><b>DATA &amp; INFRASTRUCTURE</b></sub><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,docker,linux,bash&theme=dark" alt="Data and Infrastructure" />
+    <img height="36" src="https://skillicons.dev/icons?i=postgres,sqlite,mysql,docker,linux,bash&theme=dark" alt="Data and Infrastructure" />
   </a>
 </p>
 
 <p align="center">
   <sub><b>FRAMEWORKS &amp; WORKFLOW</b></sub><br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flask,react,tailwind,git,githubactions,postman&theme=dark" alt="Frameworks and Workflow" />
+    <img height="36" src="https://skillicons.dev/icons?i=flask,react,tailwind,git,githubactions,postman&theme=dark" alt="Frameworks and Workflow" />
   </a>
 </p>
 
