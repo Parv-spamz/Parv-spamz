@@ -178,7 +178,7 @@
 
 <p align="center">
   <sub><b>BUSINESS &amp; LEADERSHIP</b></sub><br/>
-  <img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/business-leadership.svg?v=2" width="740" alt="Business and Leadership Competencies" />
+  <img src="https://raw.githubusercontent.com/Parv-spamz/Parv-spamz/main/assets/business-leadership-v2.svg" width="740" alt="Business and Leadership Competencies" />
 </p>
 
 <p align="center">
